@@ -2,3 +2,4 @@
 2.  Complete list of issues
 3.  Plan prototype
 4.  Go back to IETF Dispatch and discuss creation of WG
+5.  Review each other's issues in the issue tracker
